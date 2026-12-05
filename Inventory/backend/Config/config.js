@@ -1,7 +1,5 @@
 const mysql = require('mysql2/promise');
-const path = require('node:path');
-
-require('dotenv').config({ path: path.join(__dirname, '.env') });
+require('dotenv').config({ path: './Config/.env' });
 
 // MySQL Config
 const pool = mysql.createPool({
