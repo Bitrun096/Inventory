@@ -1,0 +1,84 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Battambang:wght@100;300;400;700;900&display=swap');
+
+* {
+    font-family: 'Battambang', sans-serif;
+    scrollbar-color: var(--second-background-color) var(--background-color);
+}
+
+:root {
+    --text-color: white;
+    --background-color: #FEB81C;
+    --second-background-color: #FD790A;
+}
+
+.black-mode {
+    --text-color: white;
+    --background-color: rgb(26, 26, 26);
+    --second-background-color: #000000;
+}
+
+.white-mode {
+    --text-color: black;
+    --background-color: rgb(231, 231, 231);
+    --second-background-color: #ffffff;
+}
+
+.default-mode {
+    --text-color: white;
+    --background-color: #FEB81C;
+    --second-background-color: #FD790A;
+}
+
+.no-break {
+  white-space: nowrap;
+  /* prevent line breaks */
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  /* IE and Edge */
+  scrollbar-width: none;
+  /* Firefox */
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+  /* Chrome, Safari, and Opera */
+}
+
+/* loading animation */
+@keyframes wobble {
+  0% {
+    transform: translateX(90%);
+  }
+
+  50% {
+    transform: translateX(-90%);
+  }
+
+  100% {
+    transform: translateX(90%);
+  }
+}
+
+@keyframes scrolling {
+  0% {
+    transform: translateX(100%);
+  }
+
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes shadow {
+  0% {
+    background-position: 98% 0;
+  }
+
+  100% {
+    background-position: -102% 0;
+  }
+}
+
