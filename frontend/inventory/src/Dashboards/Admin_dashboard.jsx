@@ -18,6 +18,7 @@ import Notification from '../Components/Notification';
 import Delete_history from '../Components/Delete_history';
 import { LanguageToggle } from '../i18n/LanguageContext';
 import Request_item from '../stocks/Request_item';
+import Approve_request from '../stocks/Approve_request';
 import Approve_report from '../Reports/Approve_report';
 
 const IMG_BASE = API_BASE_URL;
